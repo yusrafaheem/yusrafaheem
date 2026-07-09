@@ -69,11 +69,3 @@ LLM Fine-Tuning &nbsp;&nbsp; RAG &nbsp;&nbsp; Vector DBs (FAISS · Chroma)
 <p>
 Distributed Systems &nbsp;&nbsp; Microservices &nbsp;&nbsp; System Design &nbsp;&nbsp; TCP/IP &amp; Socket Programming &nbsp;&nbsp; REST APIs
 </p>
-
-<br/>
-
-## GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=yusrafaheem&show_icons=true&theme=tokyonight" />
-</p>
