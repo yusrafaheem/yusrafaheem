@@ -18,7 +18,7 @@
 
 ## About Me 😀
 
-- CS student at George Washington University (Class of 2027) focused on **AI/ML engineering, trustworthy AI, and distributed systems**
+- CS student at George Washington University focused on **AI/ML engineering, trustworthy AI, and distributed systems**
 - Currently an **AI Engineering Extern at Amazon**, building an end-to-end document-intelligence pipeline (OCR + RAG) for Pfizer's clinical supply chain
 - Building **multimodal authentication engines, fairness auditing frameworks, and full-stack ML products** as a researcher at GW SEAS and founder of Veribuy
 - I like **adversarial ML, LLM fine-tuning, and RAG systems**, plus the systems-level work (distributed infra, networking, cloud) that gets them into production
