@@ -24,7 +24,7 @@
 - I like **adversarial ML, LLM fine-tuning, and RAG systems**, plus the systems-level work (distributed infra, networking, cloud) that gets them into production
 - Founder of **Veribuy**, a live full-stack price-comparison platform — GW New Venture Competition Semifinalist
 
-## Tech Stack ;)
+## Tech Stack 
 
 ### Languages
 <p>
